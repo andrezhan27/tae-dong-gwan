@@ -1296,7 +1296,9 @@ button {
   }
 
   .menu-collage {
-    min-height: min(118vw, 44rem);
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 10 / 9;
   }
 
   .menu-download {
