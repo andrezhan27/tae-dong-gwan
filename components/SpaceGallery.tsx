@@ -5,7 +5,7 @@ import { motion, useReducedMotion } from "framer-motion";
 import { useLanguage } from "./LanguageProvider";
 import { Reveal } from "./Reveal";
 
-const images = Array.from({ length: 6 }, (_, index) => `/images/restaurant/space-${index + 1}.png`);
+const images = Array.from({ length: 7 }, (_, index) => `/space-${index + 1}.webp`);
 
 export function SpaceGallery() {
   const { t } = useLanguage();
@@ -39,7 +39,10 @@ export function SpaceGallery() {
                 src={src}
                 alt={`${t.space.image} ${index + 1}`}
                 fill
-                sizes="(max-width: 820px) 44vw, 38vw"
+                sizes={index === 0 || index >= images.length - 2
+                  ? "(max-width: 600px) calc(100vw - 3rem), (max-width: 820px) 44vw, 38vw"
+                  : "(max-width: 600px) calc((100vw - 3.75rem) / 2), (max-width: 820px) 44vw, 38vw"}
+                loading={index < 2 ? "eager" : undefined}
                 className="space-image"
               />
               <figcaption>0{index + 1}</figcaption>

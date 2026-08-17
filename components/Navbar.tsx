@@ -18,10 +18,9 @@ export function Navbar() {
   const leftLinks = [
     ["#home", t.nav.home],
     ["#space", t.nav.space],
-    ["#menu", t.nav.menu],
   ];
   const rightLinks = [
-    ["#events", t.nav.events],
+    ["#menu", t.nav.menu],
     ["#information", t.nav.info],
   ];
   const mobileLinks = [...leftLinks, ...rightLinks];
@@ -43,17 +42,16 @@ export function Navbar() {
   return (
     <header className={`navbar ${scrolled || open ? "navbar--solid" : ""} ${open ? "navbar--open" : ""}`}>
       <div className="nav-inner">
-        <a className="wordmark" href="#home" aria-label="Shifu Ramen Expo home">
-          <span>SHIFU</span>
-          <small>RAMEN</small>
+        <a className="wordmark" href="#home" aria-label="Tae Dong Gwan home">
+          <span>TAE DONG GWAN</span>
         </a>
 
         <nav className="desktop-nav" aria-label="Main navigation">
           {leftLinks.map(([href, label]) => (
             <a key={href} href={href}>{label}</a>
           ))}
-          <a className="nav-center-logo" href="#home" aria-label="Shifu Ramen home">
-            <Image src="/logo/shifu-ramen-logo.png" alt="" width={48} height={48} />
+          <a className="nav-center-logo" href="#home" aria-label="Tae Dong Gwan home">
+            <Image src="/logo-nobg.webp" alt="" width={48} height={48} />
           </a>
           {rightLinks.map(([href, label]) => (
             <a key={href} href={href}>{label}</a>

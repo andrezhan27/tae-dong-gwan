@@ -1,15 +1,14 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 
 const restaurantInfo = {
-  reservationWidgetUrl: "https://reserve.intelis.pt/shifuramen-expo",
+  reservationWidgetUrl: "https://reserve.intelis.pt/taedonggwan",
 };
 
 export const metadata: Metadata = {
   title: "Reservar mesa",
-  description: "Reserve a sua mesa no Shifu Ramen Expo.",
+  description: "Reserve a sua mesa no Tae Dong Gwan.",
   alternates: { canonical: "/reservas" },
   robots: { index: false, follow: false },
 };
@@ -19,8 +18,7 @@ export default function ReservationsPage() {
     <main className="reservation-page">
       <header className="reservation-header">
         <Link className="reservation-brand" href="/#home" scroll>
-          <Image src="/logo/shifu-ramen-logo.png" alt="Ramen Shifu logo" width={44} height={44} />
-          <span>SHIFU <small>RAMEN</small></span>
+          <span>TAE DONG GWAN</span>
         </Link>
         <Link className="reservation-back" href="/#home" scroll>
           <ArrowLeft size={17} aria-hidden="true" /> Voltar
@@ -31,7 +29,7 @@ export default function ReservationsPage() {
           className="block h-full w-full border-0"
           loading="eager"
           src={restaurantInfo.reservationWidgetUrl}
-          title="Shifu Ramen Reservation Form"
+          title="Tae Dong Gwan Reservation Form"
         />
       </div>
     </main>

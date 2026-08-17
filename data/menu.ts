@@ -15,16 +15,16 @@ export type MenuItemData = {
 
 export const menuItems: MenuItemData[] = [
   {
-    id: "shifu-ramen",
+    id: "tae-dong-gwan",
     number: "01",
     category: { pt: "Especialidade", en: "Signature" },
-    title: { pt: "Ramen Shifu", en: "Shifu Ramen" },
+    title: { pt: "Tae Dong Gwan", en: "Tae Dong Gwan" },
     description: {
       pt: "Caldo sedoso, frango crocante, ovo cremoso e um toque de picante que fica na memória.",
       en: "Silky broth, crisp chicken, a soft egg and a touch of heat that stays with you.",
     },
     image: "/images/menu/food-ramen.png",
-    imageAlt: { pt: "Taça de ramen Shifu", en: "Bowl of Shifu ramen" },
+    imageAlt: { pt: "Taça de ramen Tae Dong Gwan", en: "Bowl of Tae Dong Gwan ramen" },
     tone: "red",
   },
   {

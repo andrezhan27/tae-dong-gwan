@@ -22,8 +22,8 @@ export function Footer() {
       <div className="site-container">
         <div className="footer-top">
           <div className="footer-brand">
-            <Image src="/logo/shifu-ramen-logo.png" alt="Ramen Shifu logo" width={76} height={76} />
-            <p><strong>SHIFU</strong><span>RAMEN</span></p>
+            <Image src="/logo-nobg.webp" alt="Tae Dong Gwan logo" width={76} height={76} />
+            <p><strong>TAE DONG GWAN</strong></p>
           </div>
           <a className="back-to-top" href="#home" aria-label="Back to top"><ArrowUp aria-hidden="true" /></a>
         </div>
@@ -35,8 +35,8 @@ export function Footer() {
           </nav>
           <div>
             <p>{t.footer.follow}</p>
-            <a href="https://www.instagram.com/ramenshifu.portugal/" target="_blank" rel="noreferrer">Instagram</a>
-            <a href="https://www.tiktok.com/@ramenshifuportugal" target="_blank" rel="noreferrer">TikTok</a>
+            <a href="https://www.instagram.com/taedonggwan.lisboa/" target="_blank" rel="noreferrer">Instagram</a>
+            <a href="https://www.facebook.com/profile.php?id=61587754830639#" target="_blank" rel="noreferrer">Facebook</a>
           </div>
           <div>
             <p>Legal</p>
@@ -46,7 +46,7 @@ export function Footer() {
         </div>
 
         <div className="footer-bottom">
-          <span>© {year} SHIFU RAMEN.</span>
+          <span>© {year} TAE DONG GWAN.</span>
           <span>{t.footer.designed} <a href="https://www.intelis.pt/" target="_blank" rel="noreferrer">INTELIS</a> · {t.footer.rights}</span>
         </div>
       </div>
